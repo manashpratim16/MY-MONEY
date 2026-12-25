@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(& D:\\\\expense-tracker\\\\venv\\\\Scripts\\\\python.exe -m pip install --disable-pip-version-check -q -r D:\\\\expense-tracker\\\\requirements.txt; & D:\\\\expense-tracker\\\\venv\\\\Scripts\\\\python.exe -m pip check; & D:\\\\expense-tracker\\\\venv\\\\Scripts\\\\python.exe -m pip list --disable-pip-version-check)",
+      "PowerShell(Get-ChildItem -Force D:\\\\expense-tracker | Format-Table Mode,LastWriteTime,Length,Name -AutoSize | Out-String; python -m pip check)",
+      "PowerShell(& D:\\\\expense-tracker\\\\venv\\\\Scripts\\\\python.exe D:\\\\expense-tracker\\\\app.py)"
+    ]
+  }
+}
